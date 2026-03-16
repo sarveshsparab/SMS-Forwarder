@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Forwarder</string>
+
+    <!-- Status -->
+    <string name="status_not_configured">Status: ⚠️ Not configured</string>
+    <string name="status_active">Status: ✅ Active</string>
+    <string name="status_disabled">Status: ⏸️ Disabled</string>
+
+    <!-- Service -->
+    <string name="enable_service">Enable SMS Forwarding</string>
+
+    <!-- Gmail Configuration -->
+    <string name="gmail_config">Gmail Configuration</string>
+    <string name="gmail_address_label">Your Gmail Address</string>
+    <string name="gmail_address_hint">your.email@gmail.com</string>
+    <string name="gmail_password_label">Gmail App Password (NOT your regular password)</string>
+    <string name="gmail_password_hint">Enter 16-character app password</string>
+    <string name="destination_email_label">Destination Email (where SMS will be sent)</string>
+    <string name="destination_email_hint">destination@example.com</string>
+
+    <!-- Filter Configuration -->
+    <string name="filter_config">SMS Filter Settings</string>
+    <string name="filter_mode_label">Filter Mode</string>
+    <string name="manage_whitelist">Manage Whitelist</string>
+    <string name="manage_blacklist">Manage Blacklist</string>
+    <string name="manage_keywords">Manage Keywords</string>
+
+    <!-- Filter Modes -->
+    <string-array name="filter_modes">
+        <item>Forward All SMS</item>
+        <item>Forward Only Whitelist</item>
+        <item>Forward All Except Blacklist</item>
+    </string-array>
+
+    <!-- Battery Optimization -->
+    <string name="battery_optimization">Battery Optimization</string>
+    <string name="battery_optimization_info">To ensure SMS are forwarded even when the phone is idle, disable battery optimization for this app.</string>
+    <string name="disable_battery_optimization">Disable Battery Optimization</string>
+
+    <!-- Buttons -->
+    <string name="save_settings">Save Settings</string>
+    <string name="send_test_email">Send Test Email</string>
+</resources>
