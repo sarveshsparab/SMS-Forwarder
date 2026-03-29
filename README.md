@@ -315,7 +315,7 @@ Copyright (c) 2026 Sarvesh Parab
 
 **Sarvesh Parab**
 - Email: sarveshsparab@gmail.com
-- GitHub: [@sarveshsparab](https://github.com/sarveshsparab) *(update with your actual GitHub username)*
+- GitHub: [@sarveshsparab](https://github.com/sarveshsparab) 
 
 ## Acknowledgments
 

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color Palette -->
+
+    <!-- Primary colors (based on app logo green) -->
+    <color name="md_theme_light_primary">#2E7D32</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#A5D6A7</color>
+    <color name="md_theme_light_onPrimaryContainer">#1B5E20</color>
+
+    <!-- Secondary colors (blue accent) -->
+    <color name="md_theme_light_secondary">#2196F3</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#BBDEFB</color>
+    <color name="md_theme_light_onSecondaryContainer">#0D47A1</color>
+
+    <!-- Error colors -->
+    <color name="md_theme_light_error">#FF6B6B</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#FFCDD2</color>
+    <color name="md_theme_light_onErrorContainer">#C62828</color>
+
+    <!-- Background colors -->
+    <color name="md_theme_light_background">#FAFAFA</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+
+    <!-- Surface colors -->
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_surfaceVariant">#E7E0EC</color>
+    <color name="md_theme_light_onSurfaceVariant">#49454F</color>
+
+    <!-- Outline colors -->
+    <color name="md_theme_light_outline">#79747E</color>
+    <color name="md_theme_light_outlineVariant">#CAC4D0</color>
+
+    <!-- Status colors -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_warning">#FFA726</color>
+    <color name="status_error">#FF6B6B</color>
+    <color name="status_disabled">#9E9E9E</color>
+
+    <!-- Additional UI colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="text_secondary">#757575</color>
+    <color name="card_background">#FFFFFF</color>
+</resources>

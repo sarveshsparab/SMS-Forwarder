@@ -15,9 +15,11 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.Spinner;
-import android.widget.Switch;
 import android.widget.TextView;
 import android.widget.Toast;
+
+import com.google.android.material.switchmaterial.SwitchMaterial;
+import com.google.android.material.chip.Chip;
 
 import android.util.Log;
 
@@ -42,15 +44,17 @@ public class MainActivity extends AppCompatActivity {
     private EditText etGmailAddress;
     private EditText etGmailPassword;
     private EditText etDestinationEmail;
-    private Switch switchServiceEnabled;
+    private SwitchMaterial switchServiceEnabled;
     private Spinner spinnerFilterMode;
-    private Button btnWhitelist;
-    private Button btnBlacklist;
-    private Button btnKeywords;
+    private Chip btnWhitelist;
+    private Chip btnBlacklist;
+    private Chip btnKeywords;
     private Button btnBatteryOptimization;
     private Button btnTestEmail;
     private Button btnSave;
     private TextView tvStatus;
+    private Button tvGithubLink;
+    private Button tvLinkedinLink;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -78,6 +82,8 @@ public class MainActivity extends AppCompatActivity {
         btnTestEmail = findViewById(R.id.btnTestEmail);
         btnSave = findViewById(R.id.btnSave);
         tvStatus = findViewById(R.id.tvStatus);
+        tvGithubLink = findViewById(R.id.tvGithubLink);
+        tvLinkedinLink = findViewById(R.id.tvLinkedinLink);
 
         // Set up filter mode spinner
         ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(this,
@@ -102,6 +108,10 @@ public class MainActivity extends AppCompatActivity {
             }
             updateServiceStatus();
         });
+
+        // Set up credit link listeners
+        tvGithubLink.setOnClickListener(v -> openUrl("https://github.com/sarveshsparab"));
+        tvLinkedinLink.setOnClickListener(v -> openUrl("https://www.linkedin.com/in/sarveshsparab/"));
     }
 
     private void loadSettings() {
@@ -357,5 +367,14 @@ public class MainActivity extends AppCompatActivity {
     protected void onResume() {
         super.onResume();
         updateServiceStatus();
+    }
+
+    private void openUrl(String url) {
+        try {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(this, "Unable to open link", Toast.LENGTH_SHORT).show();
+        }
     }
 }

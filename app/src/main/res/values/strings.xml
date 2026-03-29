@@ -41,4 +41,9 @@
     <!-- Buttons -->
     <string name="save_settings">Save Settings</string>
     <string name="send_test_email">Send Test Email</string>
+
+    <!-- Credits -->
+    <string name="credit_text">Created and open sourced by Sarvesh Parab</string>
+    <string name="github_link">GitHub</string>
+    <string name="linkedin_link">LinkedIn</string>
 </resources>

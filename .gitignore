@@ -120,3 +120,6 @@ credentials.properties
 # play_store_assets/
 # screenshots/
 # feature_graphic.png
+keystore.properties
+*.keystore
+*.jks
